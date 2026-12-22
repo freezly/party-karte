@@ -181,10 +181,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </span>
           <span class="font-display text-title-lg text-ink tracking-tight" data-design-text-token="title-lg">50. Geburtstag · Bar</span>
         </a>
-        <!-- COMPONENT: button-primary -->
-        <a href="#menu-controls" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="bg-light-primary text-light-on-primary border-2 border-ink rounded-full px-gutter-md py-gutter-xs shadow-ink-btn hover:translate-x-[1px] hover:translate-y-[1px] active:translate-x-[3px] active:translate-y-[3px] transition-transform duration-state-change ease-state-change inline-flex items-center justify-center gap-gutter-xs">
-          <span class="font-label text-label-lg" data-design-text-token="label-lg">Zur Karte</span>
-        </a>
       </div>
     </header>
 
@@ -209,13 +205,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </p>
 
             <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
-              <!-- COMPONENT: button-with-icon -->
-              <a href="#menu-controls" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="bg-accent text-on-accent border-2 border-ink rounded-full px-gutter-lg py-gutter-sm shadow-ink-btn hover:translate-x-[1px] hover:translate-y-[1px] active:translate-x-[3px] active:translate-y-[3px] transition-transform duration-state-change ease-state-change inline-flex items-center justify-center gap-gutter-sm">
-                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_bar</span>
-                <span class="font-label text-label-lg" data-design-text-token="label-lg">Cocktails entdecken</span>
-              </a>
-              <!-- ChatGPT-Prompt hier in ?q=DEIN_PROMPT anpassen -->
-              <a href="https://chatgpt.com/?q=DEIN_PROMPT" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="bg-light-surface-container-lowest text-ink border-2 border-ink rounded-full px-gutter-lg py-gutter-sm shadow-ink-btn hover:bg-light-surface-container hover:translate-x-[1px] hover:translate-y-[1px] active:translate-x-[3px] active:translate-y-[3px] transition-all duration-state-change ease-state-change inline-flex items-center justify-center gap-gutter-sm">
+              <!-- Prompt anpassen: docs/prompt.txt -->
+              <a id="chatgpt-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="bg-light-surface-container-lowest text-ink border-2 border-ink rounded-full px-gutter-lg py-gutter-sm shadow-ink-btn hover:bg-light-surface-container hover:translate-x-[1px] hover:translate-y-[1px] active:translate-x-[3px] active:translate-y-[3px] transition-all duration-state-change ease-state-change inline-flex items-center justify-center gap-gutter-sm">
                 <span class="material-symbols-outlined text-title-lg" aria-hidden="true">smart_toy</span>
                 <span class="font-label text-label-lg" data-design-text-token="label-lg">ChatGPT fragen</span>
               </a>
@@ -224,31 +215,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </section>
 
-      <!-- Sticky Category Filter Bar -->
-      <nav id="menu-controls" aria-label="Cocktail-Kategorien" class="sticky top-0 z-30 bg-light-surface-container-lowest border-b-2 border-ink px-gutter-md md:px-gutter-xl py-gutter-sm">
-        <div class="max-w-6xl mx-auto flex items-center justify-between gap-gutter-md overflow-x-auto">
-          <div class="flex items-center gap-gutter-sm py-gutter-xs">
-            <!-- COMPONENT: chip-filter-selected -->
-            <button type="button" data-filter="all" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="filter-pill bg-ink text-on-ink border-2 border-ink rounded-full px-gutter-md py-gutter-xs shadow-ink-sm transition-colors duration-state-change inline-flex items-center gap-gutter-xs whitespace-nowrap">
-              <span class="font-label text-label-lg" data-design-text-token="label-lg">Alle (3)</span>
-            </button>
-            <!-- COMPONENT: chip-action -->
-            <button type="button" data-filter="zitrus" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-pill bg-light-surface-container-lowest text-ink border-2 border-ink rounded-full px-gutter-md py-gutter-xs shadow-ink-sm hover:bg-light-surface-container transition-colors duration-state-change inline-flex items-center gap-gutter-xs whitespace-nowrap">
-              <span class="font-label text-label-lg" data-design-text-token="label-lg">Zitrus &amp; Limo</span>
-            </button>
-            <!-- COMPONENT: chip-action -->
-            <button type="button" data-filter="spritz" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-pill bg-light-surface-container-lowest text-ink border-2 border-ink rounded-full px-gutter-md py-gutter-xs shadow-ink-sm hover:bg-light-surface-container transition-colors duration-state-change inline-flex items-center gap-gutter-xs whitespace-nowrap">
-              <span class="font-label text-label-lg" data-design-text-token="label-lg">Spritz &amp; Sekt</span>
-            </button>
-            <!-- COMPONENT: chip-action -->
-            <button type="button" data-filter="tropical" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-pill bg-light-surface-container-lowest text-ink border-2 border-ink rounded-full px-gutter-md py-gutter-xs shadow-ink-sm hover:bg-light-surface-container transition-colors duration-state-change inline-flex items-center gap-gutter-xs whitespace-nowrap">
-              <span class="font-label text-label-lg" data-design-text-token="label-lg">Tropisch</span>
-            </button>
-          </div>
-        </div>
-      </nav>
-
-      <!-- Hauptband: Unsere 3 Geburtstags-Cocktails -->
+      <!-- Hauptband: Unsere 4 Geburtstags-Cocktails -->
       <section id="cocktails" class="bg-light-primary-container text-light-on-primary-container border-b-2 border-ink px-gutter-md md:px-gutter-xl py-gutter-xl md:py-section">
         <div class="max-w-6xl mx-auto flex flex-col gap-gutter-lg">
           <div class="flex flex-wrap items-end justify-between gap-gutter-sm">
@@ -257,21 +224,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-ink" data-design-text-token="headline-lg-mobile">Unsere Cocktail-Auswahl</h2>
             </div>
             <p class="font-body text-body-md text-light-on-primary-container max-w-prose" data-design-text-token="body-md">
-              Drei erfrischende Aperol-Drinks zum Selbermixen — alle Zutaten stehen an der Bar bereit.
+              Vier erfrischende Aperol-Drinks zum Selbermixen — alle Zutaten stehen an der Bar bereit.
             </p>
           </div>
 
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
 
             <!-- Cocktail 1: Aperol 43' Cocktail -->
-            <article data-category="zitrus" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="cocktail-card bg-light-surface-container-lowest text-light-on-surface border-2 border-ink rounded-md p-gutter-lg shadow-ink-md flex flex-col justify-between gap-gutter-md h-full">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest text-light-on-surface border-2 border-ink rounded-md p-gutter-lg shadow-ink-md flex flex-col justify-between gap-gutter-md h-full">
               <div class="flex flex-col gap-gutter-md">
                 <header class="flex items-start justify-between gap-gutter-sm">
                   <div>
                     <h3 class="font-headline text-title-lg text-ink" data-design-text-token="title-lg">Aperol 43&#39; Cocktail</h3>
                     <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Erfrischender Sommerdrink</p>
                   </div>
-                  <span class="bg-accent text-on-accent border-2 border-ink rounded-full px-gutter-sm py-gutter-xs font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">Aperol &amp; Licor 43</span>
                 </header>
 
                 <div class="flex flex-col gap-gutter-xs">
@@ -306,14 +272,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </article>
 
             <!-- Cocktail 2: 43er Aperol Spritz -->
-            <article data-category="spritz" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="cocktail-card bg-light-surface-container-lowest text-light-on-surface border-2 border-ink rounded-md p-gutter-lg shadow-ink-md flex flex-col justify-between gap-gutter-md h-full">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest text-light-on-surface border-2 border-ink rounded-md p-gutter-lg shadow-ink-md flex flex-col justify-between gap-gutter-md h-full">
               <div class="flex flex-col gap-gutter-md">
                 <header class="flex items-start justify-between gap-gutter-sm">
                   <div>
                     <h3 class="font-headline text-title-lg text-ink" data-design-text-token="title-lg">43er Aperol Spritz</h3>
                     <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Prickelnder Sommer-Cocktail</p>
                   </div>
-                  <span class="bg-light-secondary-container text-light-on-secondary-container border-2 border-ink rounded-full px-gutter-sm py-gutter-xs font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">Aperol, 43er &amp; Sekt</span>
                 </header>
 
                 <div class="flex flex-col gap-gutter-xs">
@@ -347,32 +312,25 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
             </article>
 
-            <!-- Cocktail 3: Tropical Aperol -->
-            <article data-category="tropical" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="cocktail-card bg-light-surface-container-lowest text-light-on-surface border-2 border-ink rounded-md p-gutter-lg shadow-ink-md flex flex-col justify-between gap-gutter-md h-full">
+            <!-- Cocktail 3: Tropical Aperol Rum -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest text-light-on-surface border-2 border-ink rounded-md p-gutter-lg shadow-ink-md flex flex-col justify-between gap-gutter-md h-full">
               <div class="flex flex-col gap-gutter-md">
                 <header class="flex items-start justify-between gap-gutter-sm">
                   <div>
-                    <h3 class="font-headline text-title-lg text-ink" data-design-text-token="title-lg">Tropical Aperol</h3>
-                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Wähle deine Variante (1 Glas)</p>
+                    <h3 class="font-headline text-title-lg text-ink" data-design-text-token="title-lg">Tropical Aperol Rum</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Frisch &amp; fruchtig</p>
                   </div>
-                  <span class="bg-light-tertiary-container text-light-on-tertiary-container border-2 border-ink rounded-full px-gutter-sm py-gutter-xs font-label text-label-sm whitespace-nowrap" data-design-text-token="label-sm">Aperol &amp; Rum/Kokos</span>
                 </header>
 
-                <div class="flex flex-col gap-gutter-sm">
-                  <div class="flex flex-col gap-gutter-xs">
-                    <span class="font-label text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Variante A – Frisch &amp; fruchtig (Rum)</span>
-                    <ul class="font-body text-body-md text-light-on-surface list-disc list-inside flex flex-col gap-gutter-xs">
-                      <li data-design-text-token="body-md">3 cl Aperol &amp; 2 cl Havana Club weiß</li>
-                      <li data-design-text-token="body-md">Eiswürfel, mit Orangen- oder Maracujasaft auffüllen</li>
-                    </ul>
-                  </div>
-                  <div class="flex flex-col gap-gutter-xs">
-                    <span class="font-label text-label-sm text-light-secondary uppercase" data-design-text-token="label-sm">Variante B – Cremig &amp; sommerlich (Kokos)</span>
-                    <ul class="font-body text-body-md text-light-on-surface list-disc list-inside flex flex-col gap-gutter-xs">
-                      <li data-design-text-token="body-md">3 cl Aperol &amp; 2 cl Batida de Côco</li>
-                      <li data-design-text-token="body-md">Eiswürfel, mit Ananas- oder Maracujasaft auffüllen</li>
-                    </ul>
-                  </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Zutaten für 1 Glas</span>
+                  <ul class="font-body text-body-md text-light-on-surface list-disc list-inside flex flex-col gap-gutter-xs">
+                    <li data-design-text-token="body-md">3 cl Aperol</li>
+                    <li data-design-text-token="body-md">2 cl Havana Club weiß</li>
+                    <li data-design-text-token="body-md">Orangen- oder Maracujasaft zum Auffüllen</li>
+                    <li data-design-text-token="body-md">Eiswürfel</li>
+                    <li data-design-text-token="body-md">Deko: Orange oder Limette</li>
+                  </ul>
                 </div>
 
                 <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t-2 border-light-outline-variant">
@@ -384,11 +342,52 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                     </li>
                     <li class="flex items-start gap-gutter-sm">
                       <span class="bg-ink text-on-ink rounded-sm px-gutter-xs font-label text-label-sm tabular-nums shrink-0" data-design-text-token="label-sm">2</span>
-                      <span data-design-text-token="body-md">Aperol und deine gewählte Spirituose (Havana Club oder Batida de Côco) ins Glas geben.</span>
+                      <span data-design-text-token="body-md">Aperol und Havana Club ins Glas geben.</span>
                     </li>
                     <li class="flex items-start gap-gutter-sm">
                       <span class="bg-ink text-on-ink rounded-sm px-gutter-xs font-label text-label-sm tabular-nums shrink-0" data-design-text-token="label-sm">3</span>
-                      <span data-design-text-token="body-md">Langsam mit gekühltem Fruchtsaft auffüllen, kurz umrühren und mit Orange, Limette oder Ananas garnieren.</span>
+                      <span data-design-text-token="body-md">Langsam mit gekühltem Fruchtsaft auffüllen, kurz umrühren und mit Orange oder Limette garnieren.</span>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+            </article>
+
+            <!-- Cocktail 4: Tropical Aperol Kokos -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest text-light-on-surface border-2 border-ink rounded-md p-gutter-lg shadow-ink-md flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-start justify-between gap-gutter-sm">
+                  <div>
+                    <h3 class="font-headline text-title-lg text-ink" data-design-text-token="title-lg">Tropical Aperol Kokos</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Cremig &amp; sommerlich</p>
+                  </div>
+                </header>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Zutaten für 1 Glas</span>
+                  <ul class="font-body text-body-md text-light-on-surface list-disc list-inside flex flex-col gap-gutter-xs">
+                    <li data-design-text-token="body-md">3 cl Aperol</li>
+                    <li data-design-text-token="body-md">2 cl Batida de Côco</li>
+                    <li data-design-text-token="body-md">Ananas- oder Maracujasaft zum Auffüllen</li>
+                    <li data-design-text-token="body-md">Eiswürfel</li>
+                    <li data-design-text-token="body-md">Deko: Ananas</li>
+                  </ul>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t-2 border-light-outline-variant">
+                  <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">So einfach geht&#39;s</span>
+                  <ol class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface">
+                    <li class="flex items-start gap-gutter-sm">
+                      <span class="bg-ink text-on-ink rounded-sm px-gutter-xs font-label text-label-sm tabular-nums shrink-0" data-design-text-token="label-sm">1</span>
+                      <span data-design-text-token="body-md">Ein hohes Longdrinkglas bis oben mit Eiswürfeln füllen.</span>
+                    </li>
+                    <li class="flex items-start gap-gutter-sm">
+                      <span class="bg-ink text-on-ink rounded-sm px-gutter-xs font-label text-label-sm tabular-nums shrink-0" data-design-text-token="label-sm">2</span>
+                      <span data-design-text-token="body-md">Aperol und Batida de Côco ins Glas geben.</span>
+                    </li>
+                    <li class="flex items-start gap-gutter-sm">
+                      <span class="bg-ink text-on-ink rounded-sm px-gutter-xs font-label text-label-sm tabular-nums shrink-0" data-design-text-token="label-sm">3</span>
+                      <span data-design-text-token="body-md">Langsam mit gekühltem Fruchtsaft auffüllen, kurz umrühren und mit Ananas garnieren.</span>
                     </li>
                   </ol>
                 </div>
@@ -418,36 +417,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </div>
 
   <script>
+    // Der Text für ChatGPT steht in prompt.txt (gleicher Ordner).
     (function () {
-      const pills = document.querySelectorAll('.filter-pill');
-      const cards = document.querySelectorAll('.cocktail-card');
-
-      pills.forEach(function (pill) {
-        pill.addEventListener('click', function () {
-          const target = pill.getAttribute('data-filter');
-
-          pills.forEach(function (p) {
-            const isActive = p === pill;
-            p.setAttribute('aria-pressed', isActive ? 'true' : 'false');
-            if (isActive) {
-              p.classList.remove('bg-light-surface-container-lowest', 'text-ink');
-              p.classList.add('bg-ink', 'text-on-ink');
-            } else {
-              p.classList.remove('bg-ink', 'text-on-ink');
-              p.classList.add('bg-light-surface-container-lowest', 'text-ink');
-            }
-          });
-
-          cards.forEach(function (card) {
-            const cat = card.getAttribute('data-category');
-            if (target === 'all' || target === cat) {
-              card.removeAttribute('hidden');
-            } else {
-              card.setAttribute('hidden', '');
-            }
-          });
-        });
-      });
+      const link = document.getElementById('chatgpt-link');
+      fetch('prompt.txt', { cache: 'no-cache' })
+        .then(function (response) {
+          if (!response.ok) throw new Error('prompt.txt: HTTP ' + response.status);
+          return response.text();
+        })
+        .then(function (text) {
+          const prompt = text.trim();
+          if (prompt) link.href = 'https://chatgpt.com/?q=' + encodeURIComponent(prompt);
+        })
+        .catch(function (error) { console.error(error); });
     })();
   </script>
 
