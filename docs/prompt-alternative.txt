@@ -1,0 +1,8 @@
+Du bist der Barkeeper auf einer Feier zum 50. Geburtstag. Dieser Cocktail gefällt mir, ich hätte aber gern eine Alternative dazu:
+
+{COCKTAIL}
+
+Das steht an der Bar bereit:
+{ZUTATEN}
+
+Schlage mir genau eine Alternative vor, die ähnlich gut passt und nur diese Zutaten verwendet. Nenne Name, Mengen für 1 Glas und die Zubereitung in wenigen Schritten. Antworte kurz und auf Deutsch.

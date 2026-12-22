@@ -179,7 +179,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <span class="bg-accent text-on-accent border-2 border-ink rounded-full w-9 h-9 inline-flex items-center justify-center shadow-ink-sm">
             <span class="material-symbols-outlined text-title-lg" aria-hidden="true">celebration</span>
           </span>
-          <span class="font-display text-title-lg text-ink tracking-tight" data-design-text-token="title-lg">50. Geburtstag · Bar</span>
+          <span class="font-display text-title-lg text-ink tracking-tight" data-design-text-token="title-lg">50. Geburtstag · Open Bar</span>
         </a>
       </div>
     </header>
@@ -191,11 +191,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <img src="images/image_1.png" alt="Aquarell-Illustration von Zitronen, Orangenscheiben, Blüten und Eiswürfeln auf hellem Hintergrund" class="absolute inset-0 w-full h-full object-cover object-right">
         <div class="relative bg-gradient-to-r from-light-surface/95 via-light-surface/80 to-light-surface/20 md:from-light-surface/90 md:via-light-surface/50 md:to-transparent px-gutter-md md:px-gutter-xl py-gutter-xl md:py-section">
           <div class="max-w-6xl mx-auto flex flex-col items-start gap-gutter-md">
-            <div class="inline-flex items-center gap-gutter-sm bg-accent text-on-accent border-2 border-ink rounded-full px-gutter-md py-gutter-xs shadow-ink-sm">
-              <span class="material-symbols-outlined text-body-md" aria-hidden="true">auto_awesome</span>
-              <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Mein 50. Geburtstag · Open Bar</span>
-            </div>
-
             <h1 class="font-display text-display-lg-mobile md:text-display-lg text-ink max-w-xl text-balance" data-design-text-token="display-lg-mobile">
               Willkommen an der Geburtstags-Bar
             </h1>
@@ -205,8 +200,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </p>
 
             <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#getraenke" class="bg-accent text-on-accent border-2 border-ink rounded-full px-gutter-lg py-gutter-sm shadow-ink-btn hover:translate-x-[1px] hover:translate-y-[1px] active:translate-x-[3px] active:translate-y-[3px] transition-transform duration-state-change ease-state-change inline-flex items-center justify-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">sports_bar</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Wein, Bier &amp; Co.</span>
+              </a>
+              <a href="#cocktails" class="bg-accent text-on-accent border-2 border-ink rounded-full px-gutter-lg py-gutter-sm shadow-ink-btn hover:translate-x-[1px] hover:translate-y-[1px] active:translate-x-[3px] active:translate-y-[3px] transition-transform duration-state-change ease-state-change inline-flex items-center justify-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_bar</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Cocktails entdecken</span>
+              </a>
               <!-- Prompt anpassen: docs/prompt.txt -->
-              <a id="chatgpt-link" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="bg-light-surface-container-lowest text-ink border-2 border-ink rounded-full px-gutter-lg py-gutter-sm shadow-ink-btn hover:bg-light-surface-container hover:translate-x-[1px] hover:translate-y-[1px] active:translate-x-[3px] active:translate-y-[3px] transition-all duration-state-change ease-state-change inline-flex items-center justify-center gap-gutter-sm">
+              <a data-prompt="prompt.txt" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="bg-light-surface-container-lowest text-ink border-2 border-ink rounded-full px-gutter-lg py-gutter-sm shadow-ink-btn hover:bg-light-surface-container hover:translate-x-[1px] hover:translate-y-[1px] active:translate-x-[3px] active:translate-y-[3px] transition-all duration-state-change ease-state-change inline-flex items-center justify-center gap-gutter-sm">
                 <span class="material-symbols-outlined text-title-lg" aria-hidden="true">smart_toy</span>
                 <span class="font-label text-label-lg" data-design-text-token="label-lg">ChatGPT fragen</span>
               </a>
@@ -215,15 +218,86 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </section>
 
+      <!-- Getränkekarte: Wein, Bier, Alkoholfreies -->
+      <section id="getraenke" class="bg-light-surface-container-low text-ink border-b-2 border-ink px-gutter-md md:px-gutter-xl py-gutter-xl md:py-section">
+        <div class="max-w-6xl mx-auto flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase">01 · Getränke</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-ink">Wein, Bier &amp; Co.</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-start">
+            <article class="bg-light-surface-container-lowest text-light-on-surface border-2 border-ink rounded-md p-gutter-lg shadow-ink-md flex flex-col gap-gutter-sm">
+              <h3 class="font-headline text-title-lg text-ink inline-flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined" aria-hidden="true">wine_bar</span>Wein &amp; Sekt
+              </h3>
+              <!-- Einleitung zu Wein, bei Bedarf einkommentieren:
+              <p class="font-body text-body-md text-light-on-surface-variant">Text</p>
+              -->
+              <ul class="font-body text-body-md divide-y-2 divide-light-outline-variant">
+                <li class="py-gutter-sm">Rotwein 1
+                  <!-- Beschreibung: <p class="text-light-on-surface-variant">Text</p> -->
+                </li>
+                <li class="py-gutter-sm">Rotwein 2
+                  <!-- Beschreibung: <p class="text-light-on-surface-variant">Text</p> -->
+                </li>
+                <li class="py-gutter-sm">Grauburgunder (Weißwein)
+                  <!-- Beschreibung: <p class="text-light-on-surface-variant">Text</p> -->
+                </li>
+                <li class="py-gutter-sm">Sekt halbtrocken
+                  <!-- Beschreibung: <p class="text-light-on-surface-variant">Text</p> -->
+                </li>
+                <li class="py-gutter-sm">Sekt alkoholfrei
+                  <!-- Beschreibung: <p class="text-light-on-surface-variant">Text</p> -->
+                </li>
+              </ul>
+            </article>
+            <article class="bg-light-surface-container-lowest text-light-on-surface border-2 border-ink rounded-md p-gutter-lg shadow-ink-md flex flex-col gap-gutter-sm">
+              <h3 class="font-headline text-title-lg text-ink inline-flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined" aria-hidden="true">sports_bar</span>Bier
+              </h3>
+              <!-- Einleitung zu Bier, bei Bedarf einkommentieren:
+              <p class="font-body text-body-md text-light-on-surface-variant">Text</p>
+              -->
+              <ul class="font-body text-body-md divide-y-2 divide-light-outline-variant">
+                <li class="py-gutter-sm">Pils
+                  <!-- Beschreibung: <p class="text-light-on-surface-variant">Text</p> -->
+                </li>
+                <li class="py-gutter-sm">Helles
+                  <!-- Beschreibung: <p class="text-light-on-surface-variant">Text</p> -->
+                </li>
+                <li class="py-gutter-sm">Kellerbier
+                  <!-- Beschreibung: <p class="text-light-on-surface-variant">Text</p> -->
+                </li>
+                <li class="py-gutter-sm">Alkoholfreies Bier
+                  <!-- Beschreibung: <p class="text-light-on-surface-variant">Text</p> -->
+                </li>
+              </ul>
+            </article>
+            <article class="bg-light-surface-container-lowest text-light-on-surface border-2 border-ink rounded-md p-gutter-lg shadow-ink-md flex flex-col gap-gutter-sm">
+              <h3 class="font-headline text-title-lg text-ink inline-flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined" aria-hidden="true">local_drink</span>Alkoholfrei
+              </h3>
+              <ul class="font-body text-body-md divide-y-2 divide-light-outline-variant">
+                <li class="py-gutter-sm">Wasser</li>
+                <li class="py-gutter-sm">Cola</li>
+                <li class="py-gutter-sm">Cola Zero</li>
+                <li class="py-gutter-sm">Zitronenlimo</li>
+                <li class="py-gutter-sm">Fanta</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <!-- Hauptband: Unsere 4 Geburtstags-Cocktails -->
-      <section id="cocktails" class="bg-light-primary-container text-light-on-primary-container border-b-2 border-ink px-gutter-md md:px-gutter-xl py-gutter-xl md:py-section">
+      <section id="cocktails" class="bg-accent/25 text-ink border-b-2 border-ink px-gutter-md md:px-gutter-xl py-gutter-xl md:py-section">
         <div class="max-w-6xl mx-auto flex flex-col gap-gutter-lg">
           <div class="flex flex-wrap items-end justify-between gap-gutter-sm">
             <div class="flex flex-col gap-gutter-xs">
-              <span class="font-label text-label-sm text-light-on-primary-container uppercase" data-design-text-token="label-sm">01 · Zum 50. Geburtstag</span>
+              <span class="font-label text-label-sm text-light-on-surface uppercase" data-design-text-token="label-sm">02 · Zum 50. Geburtstag</span>
               <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-ink" data-design-text-token="headline-lg-mobile">Unsere Cocktail-Auswahl</h2>
             </div>
-            <p class="font-body text-body-md text-light-on-primary-container max-w-prose" data-design-text-token="body-md">
+            <p class="font-body text-body-md text-light-on-surface max-w-prose" data-design-text-token="body-md">
               Vier erfrischende Aperol-Drinks zum Selbermixen — alle Zutaten stehen an der Bar bereit.
             </p>
           </div>
@@ -269,6 +343,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   </ol>
                 </div>
               </div>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" data-prompt="prompt-alternative.txt" class="bg-light-surface-container-lowest text-ink border-2 border-ink rounded-full px-gutter-md py-gutter-xs shadow-ink-sm hover:bg-light-surface-container transition-colors duration-state-change inline-flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">autorenew</span>
+                  <span class="font-label text-label-lg">Alternative mixen</span>
+                </a>
+                <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" data-prompt="prompt-alkoholfrei.txt" class="bg-light-surface-container-lowest text-ink border-2 border-ink rounded-full px-gutter-md py-gutter-xs shadow-ink-sm hover:bg-light-surface-container transition-colors duration-state-change inline-flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">no_drinks</span>
+                  <span class="font-label text-label-lg">Alkoholfreie Alternative</span>
+                </a>
+              </div>
             </article>
 
             <!-- Cocktail 2: 43er Aperol Spritz -->
@@ -309,6 +393,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                     </li>
                   </ol>
                 </div>
+              </div>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" data-prompt="prompt-alternative.txt" class="bg-light-surface-container-lowest text-ink border-2 border-ink rounded-full px-gutter-md py-gutter-xs shadow-ink-sm hover:bg-light-surface-container transition-colors duration-state-change inline-flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">autorenew</span>
+                  <span class="font-label text-label-lg">Alternative mixen</span>
+                </a>
+                <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" data-prompt="prompt-alkoholfrei.txt" class="bg-light-surface-container-lowest text-ink border-2 border-ink rounded-full px-gutter-md py-gutter-xs shadow-ink-sm hover:bg-light-surface-container transition-colors duration-state-change inline-flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">no_drinks</span>
+                  <span class="font-label text-label-lg">Alkoholfreie Alternative</span>
+                </a>
               </div>
             </article>
 
@@ -351,6 +445,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   </ol>
                 </div>
               </div>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" data-prompt="prompt-alternative.txt" class="bg-light-surface-container-lowest text-ink border-2 border-ink rounded-full px-gutter-md py-gutter-xs shadow-ink-sm hover:bg-light-surface-container transition-colors duration-state-change inline-flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">autorenew</span>
+                  <span class="font-label text-label-lg">Alternative mixen</span>
+                </a>
+                <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" data-prompt="prompt-alkoholfrei.txt" class="bg-light-surface-container-lowest text-ink border-2 border-ink rounded-full px-gutter-md py-gutter-xs shadow-ink-sm hover:bg-light-surface-container transition-colors duration-state-change inline-flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">no_drinks</span>
+                  <span class="font-label text-label-lg">Alkoholfreie Alternative</span>
+                </a>
+              </div>
             </article>
 
             <!-- Cocktail 4: Tropical Aperol Kokos -->
@@ -392,6 +496,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   </ol>
                 </div>
               </div>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" data-prompt="prompt-alternative.txt" class="bg-light-surface-container-lowest text-ink border-2 border-ink rounded-full px-gutter-md py-gutter-xs shadow-ink-sm hover:bg-light-surface-container transition-colors duration-state-change inline-flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">autorenew</span>
+                  <span class="font-label text-label-lg">Alternative mixen</span>
+                </a>
+                <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" data-prompt="prompt-alkoholfrei.txt" class="bg-light-surface-container-lowest text-ink border-2 border-ink rounded-full px-gutter-md py-gutter-xs shadow-ink-sm hover:bg-light-surface-container transition-colors duration-state-change inline-flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">no_drinks</span>
+                  <span class="font-label text-label-lg">Alkoholfreie Alternative</span>
+                </a>
+              </div>
             </article>
 
           </div>
@@ -417,19 +531,41 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </div>
 
   <script>
-    // Der Text für ChatGPT steht in prompt.txt (gleicher Ordner).
+    // Texte für ChatGPT liegen im selben Ordner:
+    //   zutaten.txt              wird überall für {ZUTATEN} eingesetzt
+    //   prompt.txt               Knopf "ChatGPT fragen"
+    //   prompt-alternative.txt   Knopf "Alternative mixen"
+    //   prompt-alkoholfrei.txt   Knopf "Alkoholfreie Alternative"
+    // {COCKTAIL} wird durch Name und Zutaten der jeweiligen Karte ersetzt.
     (function () {
-      const link = document.getElementById('chatgpt-link');
-      fetch('prompt.txt', { cache: 'no-cache' })
-        .then(function (response) {
-          if (!response.ok) throw new Error('prompt.txt: HTTP ' + response.status);
+      function load(file) {
+        return fetch(file, { cache: 'no-cache' }).then(function (response) {
+          if (!response.ok) throw new Error(file + ': HTTP ' + response.status);
           return response.text();
-        })
-        .then(function (text) {
-          const prompt = text.trim();
-          if (prompt) link.href = 'https://chatgpt.com/?q=' + encodeURIComponent(prompt);
-        })
-        .catch(function (error) { console.error(error); });
+        });
+      }
+
+      function describe(card) {
+        if (!card) return '';
+        const items = Array.from(card.querySelectorAll('ul li'), function (li) {
+          return '- ' + li.textContent.trim();
+        });
+        return [card.querySelector('h3').textContent.trim()].concat(items).join('\n');
+      }
+
+      const ingredients = load('zutaten.txt');
+
+      document.querySelectorAll('a[data-prompt]').forEach(function (link) {
+        Promise.all([load(link.dataset.prompt), ingredients])
+          .then(function (texts) {
+            const prompt = texts[0]
+              .split('{COCKTAIL}').join(describe(link.closest('article')))
+              .split('{ZUTATEN}').join(texts[1].trim())
+              .trim();
+            if (prompt) link.href = 'https://chatgpt.com/?q=' + encodeURIComponent(prompt);
+          })
+          .catch(function (error) { console.error(error); });
+      });
     })();
   </script>
 

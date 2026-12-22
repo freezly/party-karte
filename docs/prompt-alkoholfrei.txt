@@ -1,0 +1,8 @@
+Du bist der Barkeeper auf einer Feier zum 50. Geburtstag. Dieser Cocktail gefällt mir, ich hätte aber gern eine alkoholfreie Alternative dazu:
+
+{COCKTAIL}
+
+Das steht an der Bar bereit:
+{ZUTATEN}
+
+Schlage mir genau einen komplett alkoholfreien Drink vor, der geschmacklich in die Richtung geht und nur alkoholfreie Zutaten aus dieser Liste verwendet. Nenne Name, Mengen für 1 Glas und die Zubereitung in wenigen Schritten. Antworte kurz und auf Deutsch.
